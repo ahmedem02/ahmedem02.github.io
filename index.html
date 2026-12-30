@@ -47,10 +47,12 @@ footer a:hover{text-decoration:underline}
 <h2>Proyectos que he montado y mantengo</h2>
 <div class="grid">
 <div class="card">
-<img src="serviem-demo.png" alt="SERVIEM Gestión, captura de demostración con datos de ejemplo">
 <h3>SERVIEM Gestión</h3>
-<p>Aplicación de gestión completa para una empresa de instalaciones: presupuestos, facturas, compras, SAT, agenda, TPV e informes. Desplegada en mi servidor con acceso seguro por red privada, copias de seguridad cifradas y archivo automático de documentos.</p>
-<div class="tags"><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">Docker</span></div>
+<p>Aplicación de gestión para una empresa de instalaciones: presupuestos, facturas, compras, servicio técnico, agenda e informes, con copias cifradas y acceso seguro.</p>
+</div>
+<div class="card">
+<h3>Panel de compraventa</h3>
+<p>Panel privado para llevar inventario, precios de compra y venta, inversión y beneficio de equipos reacondicionados.</p>
 </div>
 <div class="card">
 <h3>Servidor doméstico con Proxmox</h3>
@@ -58,18 +60,13 @@ footer a:hover{text-decoration:underline}
 <div class="tags"><span class="tag">Proxmox</span><span class="tag">Linux</span><span class="tag">Nextcloud</span><span class="tag">Tailscale</span></div>
 </div>
 <div class="card">
-<img src="panel-demo.png" alt="Panel de compraventa, captura de demostración con datos de ejemplo">
-<h3>Panel de compraventa</h3>
-<p>Panel privado para gestionar mi compraventa de tecnología reacondicionada: inventario con fotos, precios de compra y venta, inversión y beneficio en tiempo real, sincronizado con mi nube privada.</p>
-<div class="tags"><span class="tag">Web</span><span class="tag">Automatización</span><span class="tag">Nextcloud</span></div>
-</div>
-<div class="card">
 <h3>Diseño web</h3>
 <p>Creación de páginas web sencillas y rápidas: presentación de servicios, mapa, contacto y diseño adaptable a móvil.</p>
 <div class="tags"><span class="tag">HTML/CSS</span><span class="tag">Responsive</span><span class="tag">Diseño web</span></div>
 </div>
 <div class="card">
-<img src="panel-solo.jpg" alt="Panel de información en una tablet">
+<button type="button" onclick="var i=document.getElementById('panel-foto');var v=i.style.display!=='block';i.style.display=v?'block':'none';this.textContent=v?'Ocultar muestra':'Ver muestra'" style="background:var(--accent);color:#fff;border:0;border-radius:999px;padding:8px 16px;font:inherit;cursor:pointer;margin-bottom:14px">Ver muestra</button>
+<img id="panel-foto" src="panel-solo.jpg" alt="Muestra del panel de información" style="display:none">
 <h3>Panel de información</h3>
 <p>Panel siempre visible con hora, fecha, tiempo, calendario, recordatorios y avisos de correo importantes conectados con IA, pensado para tener lo importante de un vistazo. <a href="https://github.com/ahmedem02/panel-informacion" style="color:var(--accent)">Ver código</a></p>
 <div class="tags"><span class="tag">Pantalla completa</span><span class="tag">Automatización</span></div>
